@@ -1,0 +1,39 @@
+single {'runs': 30, 'success': 20, 'success_pct': 66.7, 'wilson': [48.8, 80.8], 'visible_pass_pct': 66.7, 'overfit_pct': 0.0, 'mean_calls': 1, 'mean_tokens': 265, 'mean_completion': 180, 'mean_wall': 11.9, 'median_wall': 11.7, 'tokens_per_solved': 398, 'wall_per_solved': 17.9, 'budget_hit_pct': 0.0, 'no_code_pct': 0.0}
+retry {'runs': 30, 'success': 21, 'success_pct': 70.0, 'wilson': [52.1, 83.3], 'visible_pass_pct': 70.0, 'overfit_pct': 0.0, 'mean_calls': 1.1, 'mean_tokens': 320, 'mean_completion': 200, 'mean_wall': 15.0, 'median_wall': 11.8, 'tokens_per_solved': 456, 'wall_per_solved': 21.4, 'budget_hit_pct': 3.3, 'no_code_pct': 0.0}
+react {'runs': 30, 'success': 19, 'success_pct': 63.3, 'wilson': [45.5, 78.1], 'visible_pass_pct': 63.3, 'overfit_pct': 0.0, 'mean_calls': 3.37, 'mean_tokens': 3168, 'mean_completion': 451, 'mean_wall': 50.4, 'median_wall': 20.1, 'tokens_per_solved': 5002, 'wall_per_solved': 79.5, 'budget_hit_pct': 13.3, 'no_code_pct': 6.7, 'model_said_done': 26, 'model_said_done_but_wrong': 7}
+tdd {'runs': 30, 'success': 23, 'success_pct': 76.7, 'wilson': [59.1, 88.2], 'visible_pass_pct': 76.7, 'overfit_pct': 0.0, 'mean_calls': 2.07, 'mean_tokens': 1609, 'mean_completion': 512, 'mean_wall': 64.2, 'median_wall': 14.1, 'tokens_per_solved': 2098, 'wall_per_solved': 83.8, 'budget_hit_pct': 23.3, 'no_code_pct': 0.0}
+critic {'runs': 30, 'success': 20, 'success_pct': 66.7, 'wilson': [48.8, 80.8], 'visible_pass_pct': 70.0, 'overfit_pct': 3.3, 'mean_calls': 2.53, 'mean_tokens': 927, 'mean_completion': 387, 'mean_wall': 26.9, 'median_wall': 16.4, 'tokens_per_solved': 1391, 'wall_per_solved': 40.3, 'budget_hit_pct': 6.7, 'no_code_pct': 0.0, 'judge_approved': 28, 'judge_approved_wrong': 9, 'false_approve_pct_of_approved': 32.1, 'first_verdict_pass_pct': 83.3}
+plan {'runs': 30, 'success': 22, 'success_pct': 73.3, 'wilson': [55.6, 85.8], 'visible_pass_pct': 73.3, 'overfit_pct': 0.0, 'mean_calls': 3.2, 'mean_tokens': 1662, 'mean_completion': 735, 'mean_wall': 99.0, 'median_wall': 34.1, 'tokens_per_solved': 2267, 'wall_per_solved': 135.0, 'budget_hit_pct': 26.7, 'no_code_pct': 0.0}
+goal {'runs': 30, 'success': 20, 'success_pct': 66.7, 'wilson': [48.8, 80.8], 'visible_pass_pct': 66.7, 'overfit_pct': 0.0, 'mean_calls': 4.13, 'mean_tokens': 4434, 'mean_completion': 526, 'mean_wall': 66.5, 'median_wall': 21.8, 'tokens_per_solved': 6652, 'wall_per_solved': 99.7, 'budget_hit_pct': 33.3, 'no_code_pct': 0.0, 'declared_done': 20, 'declared_done_but_visible_fails': 0, 'declared_done_but_wrong': 0}
+goal_llm {'runs': 30, 'success': 21, 'success_pct': 70.0, 'wilson': [52.1, 83.3], 'visible_pass_pct': 76.7, 'overfit_pct': 6.7, 'mean_calls': 3.67, 'mean_tokens': 2826, 'mean_completion': 361, 'mean_wall': 44.3, 'median_wall': 19.9, 'tokens_per_solved': 4037, 'wall_per_solved': 63.3, 'budget_hit_pct': 6.7, 'no_code_pct': 0.0, 'declared_done': 28, 'declared_done_but_visible_fails': 5, 'declared_done_but_wrong': 7}
+tdd_min {'runs': 30, 'success': 20, 'success_pct': 66.7, 'wilson': [48.8, 80.8], 'visible_pass_pct': 66.7, 'overfit_pct': 0.0, 'mean_calls': 2.4, 'mean_tokens': 1697, 'mean_completion': 552, 'mean_wall': 41.4, 'median_wall': 17.3, 'tokens_per_solved': 2546, 'wall_per_solved': 62.0, 'budget_hit_pct': 33.3, 'no_code_pct': 0.0}
+{'a': 'retry', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 3.3, 'ci_pp': [-6.7, 13.3], 'a_only': 2, 'b_only': 1, 'p': 1.0, 'holm': 1.0}
+{'a': 'react', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': -3.3, 'ci_pp': [-16.7, 6.7], 'a_only': 1, 'b_only': 2, 'p': 1.0, 'holm': 1.0}
+{'a': 'tdd', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 10.0, 'ci_pp': [0.0, 23.3], 'a_only': 3, 'b_only': 0, 'p': 0.25, 'holm': 1.0}
+{'a': 'critic', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 0.0, 'ci_pp': [-13.3, 13.3], 'a_only': 2, 'b_only': 2, 'p': 1.0, 'holm': 1.0}
+{'a': 'plan', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 6.7, 'ci_pp': [-6.7, 20.0], 'a_only': 3, 'b_only': 1, 'p': 0.625, 'holm': 1.0}
+{'a': 'goal', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 0.0, 'ci_pp': [-13.3, 13.3], 'a_only': 2, 'b_only': 2, 'p': 1.0, 'holm': 1.0}
+{'a': 'goal_llm', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 3.3, 'ci_pp': [-10.0, 16.7], 'a_only': 3, 'b_only': 2, 'p': 1.0, 'holm': 1.0}
+{'a': 'tdd_min', 'b': 'single', 'metric': 'success', 'pairs': 30, 'diff_pp': 0.0, 'ci_pp': [-10.0, 10.0], 'a_only': 1, 'b_only': 1, 'p': 1.0, 'holm': 1.0}
+{'a': 'goal', 'b': 'goal_llm', 'metric': 'success', 'pairs': 30, 'diff_pp': -3.3, 'ci_pp': [-13.3, 6.7], 'a_only': 1, 'b_only': 2, 'p': 1.0}
+{'a': 'tdd', 'b': 'plan', 'metric': 'success', 'pairs': 30, 'diff_pp': 3.3, 'ci_pp': [-6.7, 13.3], 'a_only': 2, 'b_only': 1, 'p': 1.0}
+{'a': 'tdd', 'b': 'goal', 'metric': 'success', 'pairs': 30, 'diff_pp': 10.0, 'ci_pp': [-3.3, 23.3], 'a_only': 4, 'b_only': 1, 'p': 0.375}
+{'a': 'goal', 'b': 'react', 'metric': 'success', 'pairs': 30, 'diff_pp': 3.3, 'ci_pp': [-6.7, 16.7], 'a_only': 2, 'b_only': 1, 'p': 1.0}
+{'a': 'tdd', 'b': 'critic', 'metric': 'success', 'pairs': 30, 'diff_pp': 10.0, 'ci_pp': [-3.3, 23.3], 'a_only': 4, 'b_only': 1, 'p': 0.375}
+{'a': 'tdd', 'b': 'tdd_min', 'metric': 'success', 'pairs': 30, 'diff_pp': 10.0, 'ci_pp': [0.0, 23.3], 'a_only': 3, 'b_only': 0, 'p': 0.25}
+{'a': 'retry', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 0.1, 'ci': [0.0, 0.27]}
+{'a': 'retry', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 3.03, 'ci': [-1.13, 9.74]}
+{'a': 'react', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 2.37, 'ci': [1.67, 3.17]}
+{'a': 'react', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 38.44, 'ci': [15.51, 71.41]}
+{'a': 'tdd', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 1.07, 'ci': [0.5, 1.67]}
+{'a': 'tdd', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 52.32, 'ci': [15.16, 102.14]}
+{'a': 'critic', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 1.53, 'ci': [1.13, 2.0]}
+{'a': 'critic', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 14.94, 'ci': [6.13, 25.39]}
+{'a': 'plan', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 2.2, 'ci': [1.6, 2.8]}
+{'a': 'plan', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 87.05, 'ci': [38.71, 144.5]}
+{'a': 'goal', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 3.13, 'ci': [2.17, 4.1]}
+{'a': 'goal', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 54.57, 'ci': [19.56, 108.17]}
+{'a': 'goal_llm', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 2.67, 'ci': [2.2, 3.23]}
+{'a': 'goal_llm', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 32.37, 'ci': [10.56, 67.46]}
+{'a': 'tdd_min', 'b': 'single', 'metric': 'model_calls', 'pairs': 30, 'diff': 1.4, 'ci': [0.73, 2.07]}
+{'a': 'tdd_min', 'b': 'single', 'metric': 'wall_seconds', 'pairs': 30, 'diff': 29.43, 'ci': [13.71, 48.79]}
