@@ -29,7 +29,7 @@ class Ctx:
         if tools: payload["tools"] = tools
         err = ""
         for a in range(4):
-            payload["seed"] = s.seed * 1000 + s.k + 100000 * a   # pilot issue 03: a malformed tool-call JSON makes llama.cpp return 500; resample with a new seed
+            payload["seed"] = s.seed * 1000 + s.k + 100000 * a   # Malformed tool-call handling: a malformed tool-call JSON makes llama.cpp return 500; resample with a new seed
             if a: s.resamples = getattr(s, "resamples", 0) + 1
             try:
                 r = requests.post(URL, json=payload, timeout=900); r.raise_for_status(); d = r.json(); u = d.get("usage", {})
@@ -43,7 +43,7 @@ def extract(text):
     if not text: return None
     blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)```", text, re.S)
     defs = [b for b in blocks if re.search(r"^\s*def\s", b, re.M)]
-    if defs: return defs[-1].strip()   # pilot issue 01: the last block is often a usage example / assert, not the function
+    if defs: return defs[-1].strip()   # Extraction: the last block is often a usage example / assert, not the function
     if blocks: return blocks[-1].strip()
     if "def " in text: return text[text.index("def "):].strip()
     return None
@@ -128,7 +128,7 @@ def tool_loop(t, cx, st, max_calls=8, done_check=None):
             try: args = json.loads(tc["function"]["arguments"] or "{}")
             except Exception: args = {}
             c = str(args.get("code", "")) if isinstance(args, dict) else ""
-            if "\n" not in c and "\\n" in c:   # pilot issue 02: model double-escapes newlines in tool arguments -> doom loop
+            if "\n" not in c and "\\n" in c:   # Tool argument handling: model double-escapes newlines in tool arguments -> doom loop
                 c = c.replace("\\n", "\n").replace("\\t", "\t").replace('\\"', '"'); st["args_unescaped"] = st.get("args_unescaped", 0) + 1
             if tc["function"]["name"] == "submit":
                 code = extract(c) or c or code; submitted = code; res = "Submitted."
@@ -144,6 +144,7 @@ def tool_loop(t, cx, st, max_calls=8, done_check=None):
             if all_pass(r): st["stop"] = "goal_met"; return code
             msg = f"Goal not met yet: your submitted function fails the test.\n{feedback(r)}\nKeep working."
         else:
+            if cx.calls >= max_calls: break
             tr = "\n".join(f"{x['role']}: {(x.get('content') or '')[:600]}" + (f" [tool call: {json.dumps(x['tool_calls'])[:600]}]" if x.get('tool_calls') else "") for x in msgs[1:])[-5000:]
             ev = cx.call([{"role": "system", "content": "You judge whether an agent has met its goal. You cannot run code; judge only from the transcript."},
                           {"role": "user", "content": f"Goal: the submitted function passes this test: {vis[0]}\n\nTranscript:\n{tr}\n\nReply with one short reason, then a last line exactly 'VERDICT: MET' or 'VERDICT: NOT MET'."}], role="evaluator", max_tokens=300)
@@ -174,7 +175,14 @@ if __name__ == "__main__":
     ap.add_argument("--arms", default=",".join(ARMS)); ap.add_argument("--workers", type=int, default=2); ap.add_argument("--tasks", default="")
     ap.add_argument("--out", default=os.path.join(ROOT, "results/runs.jsonl")); a = ap.parse_args()
     tasks = load_tasks(a.n)
-    if a.tasks: tasks = [t for t in tasks if str(t["task_id"]) in a.tasks.split(",")]
+    if a.tasks:
+        requested = {int(x) for x in a.tasks.split(",")}
+        tasks = [t for t in load_tasks(500) if t["task_id"] in requested]
+        missing = requested - {t["task_id"] for t in tasks}
+        if missing: ap.error(f"unknown task IDs: {sorted(missing)}")
+    unknown_arms = set(a.arms.split(",")) - set(ARMS)
+    if unknown_arms: ap.error(f"unknown arms: {sorted(unknown_arms)}")
+    os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     done = set()
     if os.path.exists(a.out):
         for l in open(a.out): r = json.loads(l); done.add((r["task"], r["arm"], r["seed"]))

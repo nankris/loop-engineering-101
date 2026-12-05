@@ -40,7 +40,7 @@ as a secondary test; Holm across the 7 "vs single" comparisons. Wilson 95% CI fo
 Infrastructure errors (HTTP failures) are re-run, not scored. Every number in the draft is re-derived from results/runs.jsonl by code/analyze.py.
 
 ## Budget
-CPU only, no paid APIs, finish within ~24 h. N tasks chosen after the pilot from measured throughput (decision recorded in STATUS.md).
+CPU only, no paid APIs, finish within ~24 h. N tasks chosen after the pilot from measured throughput (see the deviation below).
 
 ## Deviation 1 (logged 2026-11-20 07:00 IST, after 132 of 2,700 full runs; before any analysis of full-run outcomes)
 - **Cut:** N reduced from 100 tasks x 3 seeds x 9 arms (2,700 runs) to **30 tasks x 1 seed (seed 0) x 9 arms = 270 runs**.
@@ -48,7 +48,7 @@ CPU only, no paid APIs, finish within ~24 h. N tasks chosen after the pilot from
 - **Task choice (deterministic):** the first 30 task_ids of the pre-registered Random(0) sample of 100, in sorted order
   (the order the runner processes them): 12,17,18,19,59,62,68,77,82,83,85,92,93,94,96,97,98,99,102,103,104,106,113,115,116,120,124,126,127,128
   (results/subset30_task_ids.txt). Finished seed-0 runs for these tasks are reused; only missing runs are executed.
-- **Suspend-tainted rows:** 8 finished rows had wall times far beyond any real call time (box suspended mid-run; e.g. task 92 goal seed 0 = 35,419 s
+- **Suspend-tainted rows:** 8 finished rows had wall times far beyond any real call time (machine suspended mid-run; e.g. task 92 goal seed 0 = 35,419 s
   for 8 calls). Rule: a row with wall_seconds / model_calls > 60 s is treated as tainted, moved to results/excluded_suspend_rows.jsonl, and re-run
   (outcome and latency both come from the re-run). Original rows kept in results/runs_full_attempt_backup_20261120.jsonl.
 - **Statistical consequences:** unit becomes the task (1 seed), so the bootstrap resamples 30 tasks; CIs are much wider than planned

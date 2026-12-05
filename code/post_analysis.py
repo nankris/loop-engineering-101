@@ -1,6 +1,6 @@
 """Numbers for the post, re-derived from results/runs.jsonl restricted to the 30-task / seed-0 subset (PREREG Deviation 1).
 Rates: bootstrap 95% CI over tasks (B=5000). Paired diffs vs single + pre-specified pairs: task bootstrap B=5000, exact McNemar.
-Latency: rows with wall_seconds/model_calls > 60 s are suspend-tainted and excluded from latency (should be 0 after re-runs)."""
+Latency: rows exceeding 2 seconds per completion token are excluded (see PREREG.md)."""
 import json, os, random, math, statistics as S, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = 5000
 sub = set(map(int, open(os.path.join(ROOT, "results/subset30_task_ids.txt")).read().strip().split(",")))
