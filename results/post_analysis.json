@@ -1,0 +1,546 @@
+{
+ "n_rows": 270,
+ "tasks": 30,
+ "per_arm_n": {
+  "single": 30,
+  "retry": 30,
+  "tdd": 30,
+  "critic": 30,
+  "plan": 30,
+  "react": 30,
+  "goal_llm": 30,
+  "tdd_min": 30,
+  "goal": 30
+ },
+ "summary": {
+  "single": {
+   "n": 30,
+   "success": 20,
+   "pct": 66.7,
+   "ci95": [
+    50.0,
+    83.3
+   ],
+   "visible_pct": 66.7,
+   "overfit": 0,
+   "mean_calls": 1,
+   "max_calls": 1,
+   "mean_tokens": 265,
+   "tokens_per_solved": 398,
+   "median_wall": 11.7,
+   "mean_wall": 11.9,
+   "latency_rows": 30,
+   "budget_hit": 0,
+   "no_code": 0,
+   "stops": {
+    "null": 30
+   }
+  },
+  "retry": {
+   "n": 30,
+   "success": 21,
+   "pct": 70.0,
+   "ci95": [
+    53.3,
+    86.7
+   ],
+   "visible_pct": 70.0,
+   "overfit": 0,
+   "mean_calls": 1.1,
+   "max_calls": 3,
+   "mean_tokens": 320,
+   "tokens_per_solved": 456,
+   "median_wall": 11.8,
+   "mean_wall": 15.0,
+   "latency_rows": 30,
+   "budget_hit": 1,
+   "no_code": 0,
+   "stops": {
+    "well_formed": 29,
+    "budget": 1
+   }
+  },
+  "react": {
+   "n": 30,
+   "success": 19,
+   "pct": 63.3,
+   "ci95": [
+    46.7,
+    80.0
+   ],
+   "visible_pct": 63.3,
+   "overfit": 0,
+   "mean_calls": 3.37,
+   "max_calls": 8,
+   "mean_tokens": 3168,
+   "tokens_per_solved": 5002,
+   "median_wall": 20.1,
+   "mean_wall": 50.4,
+   "latency_rows": 30,
+   "budget_hit": 4,
+   "no_code": 2,
+   "stops": {
+    "model_done": 24,
+    "budget": 4,
+    "no_tool_no_code": 2
+   },
+   "model_said_done": 26,
+   "model_said_done_but_wrong": 7
+  },
+  "tdd": {
+   "n": 30,
+   "success": 23,
+   "pct": 76.7,
+   "ci95": [
+    60.0,
+    90.0
+   ],
+   "visible_pct": 76.7,
+   "overfit": 0,
+   "mean_calls": 2.07,
+   "max_calls": 5,
+   "mean_tokens": 1609,
+   "tokens_per_solved": 2098,
+   "median_wall": 14.1,
+   "mean_wall": 64.2,
+   "latency_rows": 30,
+   "budget_hit": 7,
+   "no_code": 0,
+   "stops": {
+    "visible_pass": 23,
+    "budget": 7
+   }
+  },
+  "critic": {
+   "n": 30,
+   "success": 20,
+   "pct": 66.7,
+   "ci95": [
+    50.0,
+    83.3
+   ],
+   "visible_pct": 70.0,
+   "overfit": 1,
+   "mean_calls": 2.53,
+   "max_calls": 6,
+   "mean_tokens": 927,
+   "tokens_per_solved": 1391,
+   "median_wall": 16.4,
+   "mean_wall": 26.9,
+   "latency_rows": 30,
+   "budget_hit": 2,
+   "no_code": 0,
+   "stops": {
+    "judge_pass": 28,
+    "budget": 2
+   },
+   "judge_approved": 28,
+   "judge_approved_wrong": 9,
+   "first_verdict_pass": 25,
+   "first_verdict_pass_but_wrong": 7,
+   "n_with_verdicts": 30
+  },
+  "plan": {
+   "n": 30,
+   "success": 22,
+   "pct": 73.3,
+   "ci95": [
+    56.7,
+    86.7
+   ],
+   "visible_pct": 73.3,
+   "overfit": 0,
+   "mean_calls": 3.2,
+   "max_calls": 6,
+   "mean_tokens": 1662,
+   "tokens_per_solved": 2267,
+   "median_wall": 34.1,
+   "mean_wall": 99.0,
+   "latency_rows": 30,
+   "budget_hit": 8,
+   "no_code": 0,
+   "stops": {
+    "visible_pass": 22,
+    "budget": 8
+   }
+  },
+  "goal": {
+   "n": 30,
+   "success": 20,
+   "pct": 66.7,
+   "ci95": [
+    50.0,
+    83.3
+   ],
+   "visible_pct": 66.7,
+   "overfit": 0,
+   "mean_calls": 4.13,
+   "max_calls": 8,
+   "mean_tokens": 4434,
+   "tokens_per_solved": 6652,
+   "median_wall": 21.8,
+   "mean_wall": 66.5,
+   "latency_rows": 30,
+   "budget_hit": 10,
+   "no_code": 0,
+   "stops": {
+    "budget": 10,
+    "goal_met": 20
+   },
+   "declared_met": 20,
+   "met_but_visible_fails": 0,
+   "met_but_wrong": 0
+  },
+  "goal_llm": {
+   "n": 30,
+   "success": 21,
+   "pct": 70.0,
+   "ci95": [
+    53.3,
+    86.7
+   ],
+   "visible_pct": 76.7,
+   "overfit": 2,
+   "mean_calls": 3.67,
+   "max_calls": 8,
+   "mean_tokens": 2826,
+   "tokens_per_solved": 4037,
+   "median_wall": 19.9,
+   "mean_wall": 44.3,
+   "latency_rows": 30,
+   "budget_hit": 2,
+   "no_code": 0,
+   "stops": {
+    "goal_met": 28,
+    "budget": 2
+   },
+   "declared_met": 28,
+   "met_but_visible_fails": 5,
+   "met_but_wrong": 7
+  },
+  "tdd_min": {
+   "n": 30,
+   "success": 20,
+   "pct": 66.7,
+   "ci95": [
+    50.0,
+    83.3
+   ],
+   "visible_pct": 66.7,
+   "overfit": 0,
+   "mean_calls": 2.4,
+   "max_calls": 5,
+   "mean_tokens": 1697,
+   "tokens_per_solved": 2546,
+   "median_wall": 17.3,
+   "mean_wall": 41.4,
+   "latency_rows": 30,
+   "budget_hit": 10,
+   "no_code": 0,
+   "stops": {
+    "visible_pass": 20,
+    "budget": 10
+   }
+  }
+ },
+ "vs_single": [
+  {
+   "a": "retry",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 3.3,
+   "ci_pp": [
+    -6.7,
+    13.3
+   ],
+   "a_only": 2,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "react",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": -3.3,
+   "ci_pp": [
+    -16.7,
+    6.7
+   ],
+   "a_only": 1,
+   "b_only": 2,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 10.0,
+   "ci_pp": [
+    0.0,
+    23.3
+   ],
+   "a_only": 3,
+   "b_only": 0,
+   "p": 0.25,
+   "holm": 1.0
+  },
+  {
+   "a": "critic",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    -13.3,
+    13.3
+   ],
+   "a_only": 2,
+   "b_only": 2,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "plan",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 6.7,
+   "ci_pp": [
+    -6.7,
+    20.0
+   ],
+   "a_only": 3,
+   "b_only": 1,
+   "p": 0.625,
+   "holm": 1.0
+  },
+  {
+   "a": "goal",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    -13.3,
+    13.3
+   ],
+   "a_only": 2,
+   "b_only": 2,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "goal_llm",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 3.3,
+   "ci_pp": [
+    -10.0,
+    16.7
+   ],
+   "a_only": 3,
+   "b_only": 2,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "tdd_min",
+   "b": "single",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    -10.0,
+    10.0
+   ],
+   "a_only": 1,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  }
+ ],
+ "pairs": [
+  {
+   "a": "goal",
+   "b": "goal_llm",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": -3.3,
+   "ci_pp": [
+    -13.3,
+    6.7
+   ],
+   "a_only": 1,
+   "b_only": 2,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "plan",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 3.3,
+   "ci_pp": [
+    -6.7,
+    13.3
+   ],
+   "a_only": 2,
+   "b_only": 1,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "goal",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 10.0,
+   "ci_pp": [
+    -3.3,
+    23.3
+   ],
+   "a_only": 4,
+   "b_only": 1,
+   "p": 0.375
+  },
+  {
+   "a": "goal",
+   "b": "react",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 3.3,
+   "ci_pp": [
+    -6.7,
+    16.7
+   ],
+   "a_only": 2,
+   "b_only": 1,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "critic",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 10.0,
+   "ci_pp": [
+    -3.3,
+    23.3
+   ],
+   "a_only": 4,
+   "b_only": 1,
+   "p": 0.375
+  },
+  {
+   "a": "tdd",
+   "b": "tdd_min",
+   "metric": "success",
+   "pairs": 30,
+   "diff_pp": 10.0,
+   "ci_pp": [
+    0.0,
+    23.3
+   ],
+   "a_only": 3,
+   "b_only": 0,
+   "p": 0.25
+  }
+ ],
+ "calls_vs_single": [
+  {
+   "a": "retry",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 0.1,
+   "ci": [
+    0.0,
+    0.27
+   ]
+  },
+  {
+   "a": "react",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 2.37,
+   "ci": [
+    1.67,
+    3.17
+   ]
+  },
+  {
+   "a": "tdd",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 1.07,
+   "ci": [
+    0.5,
+    1.67
+   ]
+  },
+  {
+   "a": "critic",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 1.53,
+   "ci": [
+    1.13,
+    2.0
+   ]
+  },
+  {
+   "a": "plan",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 2.2,
+   "ci": [
+    1.6,
+    2.8
+   ]
+  },
+  {
+   "a": "goal",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 3.13,
+   "ci": [
+    2.17,
+    4.1
+   ]
+  },
+  {
+   "a": "goal_llm",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 2.67,
+   "ci": [
+    2.2,
+    3.23
+   ]
+  },
+  {
+   "a": "tdd_min",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 30,
+   "diff": 1.4,
+   "ci": [
+    0.73,
+    2.07
+   ]
+  }
+ ],
+ "tasks_all_arms_solved": 16,
+ "tasks_no_arm_solved": 4
+}

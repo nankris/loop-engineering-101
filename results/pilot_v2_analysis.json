@@ -1,0 +1,583 @@
+{
+ "n_rows": 54,
+ "tasks": 6,
+ "seeds": [
+  99
+ ],
+ "summary": {
+  "single": {
+   "runs": 6,
+   "success": 6,
+   "success_pct": 100.0,
+   "wilson": [
+    61.0,
+    100.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 0.0,
+   "mean_calls": 1,
+   "mean_tokens": 268,
+   "mean_completion": 180,
+   "mean_wall": 9.6,
+   "median_wall": 10.4,
+   "tokens_per_solved": 268,
+   "wall_per_solved": 9.6,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0
+  },
+  "retry": {
+   "runs": 6,
+   "success": 6,
+   "success_pct": 100.0,
+   "wilson": [
+    61.0,
+    100.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 0.0,
+   "mean_calls": 1,
+   "mean_tokens": 267,
+   "mean_completion": 179,
+   "mean_wall": 9.4,
+   "median_wall": 9.4,
+   "tokens_per_solved": 267,
+   "wall_per_solved": 9.4,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0
+  },
+  "react": {
+   "runs": 6,
+   "success": 5,
+   "success_pct": 83.3,
+   "wilson": [
+    43.6,
+    97.0
+   ],
+   "visible_pass_pct": 83.3,
+   "overfit_pct": 0.0,
+   "mean_calls": 3,
+   "mean_tokens": 4289,
+   "mean_completion": 647,
+   "mean_wall": 66.9,
+   "median_wall": 25.3,
+   "tokens_per_solved": 5147,
+   "wall_per_solved": 80.3,
+   "budget_hit_pct": 16.7,
+   "no_code_pct": 0.0,
+   "model_said_done": 5,
+   "model_said_done_but_wrong": 0
+  },
+  "tdd": {
+   "runs": 6,
+   "success": 5,
+   "success_pct": 83.3,
+   "wilson": [
+    43.6,
+    97.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 16.7,
+   "mean_calls": 1.17,
+   "mean_tokens": 418,
+   "mean_completion": 262,
+   "mean_wall": 13.9,
+   "median_wall": 11.1,
+   "tokens_per_solved": 502,
+   "wall_per_solved": 16.7,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0
+  },
+  "critic": {
+   "runs": 6,
+   "success": 5,
+   "success_pct": 83.3,
+   "wilson": [
+    43.6,
+    97.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 16.7,
+   "mean_calls": 2,
+   "mean_tokens": 561,
+   "mean_completion": 266,
+   "mean_wall": 14.6,
+   "median_wall": 13.8,
+   "tokens_per_solved": 673,
+   "wall_per_solved": 17.5,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0,
+   "judge_approved": 6,
+   "judge_approved_wrong": 1,
+   "false_approve_pct_of_approved": 16.7,
+   "first_verdict_pass_pct": 100.0
+  },
+  "plan": {
+   "runs": 6,
+   "success": 6,
+   "success_pct": 100.0,
+   "wilson": [
+    61.0,
+    100.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 0.0,
+   "mean_calls": 2,
+   "mean_tokens": 945,
+   "mean_completion": 482,
+   "mean_wall": 29.9,
+   "median_wall": 31.9,
+   "tokens_per_solved": 945,
+   "wall_per_solved": 29.9,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0
+  },
+  "goal": {
+   "runs": 6,
+   "success": 6,
+   "success_pct": 100.0,
+   "wilson": [
+    61.0,
+    100.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 0.0,
+   "mean_calls": 2,
+   "mean_tokens": 1247,
+   "mean_completion": 297,
+   "mean_wall": 21.2,
+   "median_wall": 20.5,
+   "tokens_per_solved": 1247,
+   "wall_per_solved": 21.2,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0,
+   "declared_done": 6,
+   "declared_done_but_visible_fails": 0,
+   "declared_done_but_wrong": 0
+  },
+  "goal_llm": {
+   "runs": 6,
+   "success": 5,
+   "success_pct": 83.3,
+   "wilson": [
+    43.6,
+    97.0
+   ],
+   "visible_pass_pct": 83.3,
+   "overfit_pct": 0.0,
+   "mean_calls": 3.83,
+   "mean_tokens": 4175,
+   "mean_completion": 491,
+   "mean_wall": 57.1,
+   "median_wall": 15.5,
+   "tokens_per_solved": 5010,
+   "wall_per_solved": 68.5,
+   "budget_hit_pct": 16.7,
+   "no_code_pct": 0.0,
+   "declared_done": 5,
+   "declared_done_but_visible_fails": 0,
+   "declared_done_but_wrong": 0
+  },
+  "tdd_min": {
+   "runs": 6,
+   "success": 6,
+   "success_pct": 100.0,
+   "wilson": [
+    61.0,
+    100.0
+   ],
+   "visible_pass_pct": 100.0,
+   "overfit_pct": 0.0,
+   "mean_calls": 1,
+   "mean_tokens": 292,
+   "mean_completion": 204,
+   "mean_wall": 11.3,
+   "median_wall": 10.1,
+   "tokens_per_solved": 292,
+   "wall_per_solved": 11.3,
+   "budget_hit_pct": 0.0,
+   "no_code_pct": 0.0
+  }
+ },
+ "comparisons": [
+  {
+   "a": "retry",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    0.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "react",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "critic",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "plan",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    0.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "goal",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    0.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "goal_llm",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "tdd_min",
+   "b": "single",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    0.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  {
+   "a": "goal",
+   "b": "goal_llm",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 16.7,
+   "ci_pp": [
+    0.0,
+    50.0
+   ],
+   "a_only": 1,
+   "b_only": 0,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "plan",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "goal",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  {
+   "a": "goal",
+   "b": "react",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 16.7,
+   "ci_pp": [
+    0.0,
+    50.0
+   ],
+   "a_only": 1,
+   "b_only": 0,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "critic",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    0.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  {
+   "a": "tdd",
+   "b": "tdd_min",
+   "metric": "success",
+   "pairs": 6,
+   "diff_pp": -16.7,
+   "ci_pp": [
+    -50.0,
+    0.0
+   ],
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  {
+   "a": "retry",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "a": "retry",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": -0.19,
+   "ci": [
+    -0.95,
+    0.54
+   ]
+  },
+  {
+   "a": "react",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 2.0,
+   "ci": [
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "a": "react",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 57.36,
+   "ci": [
+    6.64,
+    151.46
+   ]
+  },
+  {
+   "a": "tdd",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 0.17,
+   "ci": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "a": "tdd",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 4.37,
+   "ci": [
+    0.01,
+    12.58
+   ]
+  },
+  {
+   "a": "critic",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "a": "critic",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 4.98,
+   "ci": [
+    3.3,
+    7.17
+   ]
+  },
+  {
+   "a": "plan",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "a": "plan",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 20.27,
+   "ci": [
+    16.65,
+    23.52
+   ]
+  },
+  {
+   "a": "goal",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "a": "goal",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 11.65,
+   "ci": [
+    5.26,
+    20.44
+   ]
+  },
+  {
+   "a": "goal_llm",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 2.83,
+   "ci": [
+    2.0,
+    4.5
+   ]
+  },
+  {
+   "a": "goal_llm",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 47.52,
+   "ci": [
+    4.48,
+    124.61
+   ]
+  },
+  {
+   "a": "tdd_min",
+   "b": "single",
+   "metric": "model_calls",
+   "pairs": 6,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "a": "tdd_min",
+   "b": "single",
+   "metric": "wall_seconds",
+   "pairs": 6,
+   "diff": 1.77,
+   "ci": [
+    -1.22,
+    5.35
+   ]
+  }
+ ]
+}
